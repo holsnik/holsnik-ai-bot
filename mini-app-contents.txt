@@ -1,0 +1,12 @@
+﻿C:\Users\Lenovo\.openhuman\users\6a28885ce85476d2945b166a\workspace\HOLSNIK-DLVNG\HOLSNIK-DELIVERY-main\mini-app\src\App.tsx
+C:\Users\Lenovo\.openhuman\users\6a28885ce85476d2945b166a\workspace\HOLSNIK-DLVNG\HOLSNIK-DELIVERY-main\mini-app\src\index.css
+C:\Users\Lenovo\.openhuman\users\6a28885ce85476d2945b166a\workspace\HOLSNIK-DLVNG\HOLSNIK-DELIVERY-main\mini-app\src\components\BottomNav.tsx
+C:\Users\Lenovo\.openhuman\users\6a28885ce85476d2945b166a\workspace\HOLSNIK-DLVNG\HOLSNIK-DELIVERY-main\mini-app\src\lib\config.ts
+C:\Users\Lenovo\.openhuman\users\6a28885ce85476d2945b166a\workspace\HOLSNIK-DLVNG\HOLSNIK-DELIVERY-main\mini-app\src\lib\telegram.ts
+C:\Users\Lenovo\.openhuman\users\6a28885ce85476d2945b166a\workspace\HOLSNIK-DLVNG\HOLSNIK-DELIVERY-main\mini-app\src\pages\AdminPage.tsx
+C:\Users\Lenovo\.openhuman\users\6a28885ce85476d2945b166a\workspace\HOLSNIK-DLVNG\HOLSNIK-DELIVERY-main\mini-app\src\pages\OrderPage.tsx
+C:\Users\Lenovo\.openhuman\users\6a28885ce85476d2945b166a\workspace\HOLSNIK-DLVNG\HOLSNIK-DELIVERY-main\mini-app\src\pages\ProfilePage.tsx
+C:\Users\Lenovo\.openhuman\users\6a28885ce85476d2945b166a\workspace\HOLSNIK-DLVNG\HOLSNIK-DELIVERY-main\mini-app\src\store\authStore.ts
+C:\Users\Lenovo\.openhuman\users\6a28885ce85476d2945b166a\workspace\HOLSNIK-DLVNG\HOLSNIK-DELIVERY-main\mini-app\src\store\notificationStore.ts
+C:\Users\Lenovo\.openhuman\users\6a28885ce85476d2945b166a\workspace\HOLSNIK-DLVNG\HOLSNIK-DELIVERY-main\mini-app\src\store\orderStore.ts
+C:\Users\Lenovo\.openhuman\users\6a28885ce85476d2945b166a\workspace\HOLSNIK-DLVNG\HOLSNIK-DELIVERY-main\mini-app\src\types\index.ts
