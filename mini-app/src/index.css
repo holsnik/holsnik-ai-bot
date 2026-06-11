@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2563EB;
+  --color-primary-soft: #EFF6FF;
+  --color-success: #16A34A;
+  --color-success-soft: #F0FDF4;
+  --color-warning: #EAB308;
+  --color-warning-soft: #FEFCE8;
+  --color-error: #DC2626;
+  --color-error-soft: #FEF2F2;
+  --color-bg: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-text: #0F172A;
+  --color-text-s: #64748B;
+  --color-text-t: #94A3B8;
+  --color-stroke: #E2E8F0;
+  --color-stroke-soft: #F1F5F9;
+  --font-family-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+}
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-family-sans);
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-stroke); border-radius: 3px; }
+
+/* Page transition */
+.page-enter {
+  animation: pageIn 0.25s ease-out;
+}
+
+@keyframes pageIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Shimmer skeleton */
+.skeleton {
+  background: linear-gradient(90deg, var(--color-stroke-soft) 25%, var(--color-stroke) 50%, var(--color-stroke-soft) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+  border-radius: 8px;
+}
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* Bottom nav glass */
+.nav-glass {
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+}
+
+.safe-bottom {
+  padding-bottom: max(env(safe-area-inset-bottom), 6px);
+}
+
+/* FAB */
+@keyframes fab-breathe {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.3); }
+  50%      { box-shadow: 0 0 0 10px rgba(37, 99, 235, 0); }
+}
+.fab-breathe { animation: fab-breathe 3s ease-in-out infinite; }
+
+/* Chat bubble in */
+@keyframes bubbleIn {
+  from { opacity: 0; transform: translateY(6px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+.bubble-in { animation: bubbleIn 0.2s ease-out; }
+
+/* Modal sheet */
+@keyframes sheetUp {
+  from { transform: translateY(100%); }
+  to   { transform: translateY(0); }
+}
+.sheet-up { animation: sheetUp 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
+
+/* Notification badge pulse */
+@keyframes badge-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+}
+.badge-pulse { animation: badge-pulse 2s ease-in-out infinite; }
+
+/* Admin panel glow */
+@keyframes admin-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(234, 179, 8, 0.2); }
+  50% { box-shadow: 0 0 0 4px rgba(234, 179, 8, 0); }
+}
+.admin-glow { animation: admin-glow 2s ease-in-out infinite; }
+
+input:focus, textarea:focus { outline: none; }
